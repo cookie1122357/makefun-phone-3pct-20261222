@@ -1,7 +1,7 @@
 import os
 
-# v3: "since March" dates the postponed update, sharpening the gag.
-LINE = "I'm at 3%: open one more app and my final words will be that software update you've postponed since March."
+# A dying phone's revenge: it refuses to go alone.
+LINE = "You ignored me at 20%, 10%, and 5% — so at 3%, I'm not dying alone: I'm taking your unsaved game with me."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
